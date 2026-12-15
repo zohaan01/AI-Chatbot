@@ -1,5 +1,0 @@
-Flask
-gunicorn
-wikipedia
-word2number
-deep-translator
