@@ -3,3 +3,4 @@ gunicorn
 openai
 Markdown
 nh3
+python-dotenv
