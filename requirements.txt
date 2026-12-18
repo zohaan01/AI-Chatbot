@@ -4,3 +4,4 @@ openai
 Markdown
 nh3
 python-dotenv
+Flask-Session
